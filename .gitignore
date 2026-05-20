@@ -1,0 +1,4 @@
+.env
+*.pyc
+__pycache__/
+linkedin-agent/data/queue.db
